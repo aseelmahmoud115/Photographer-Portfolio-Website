@@ -1,0 +1,94 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    background: #000;
+    color: #fff;
+    line-height: 1.6;
+}
+
+/*============= Navbar Section =============*/
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: transparent;
+}
+
+.navbar .logo {
+    font-weight: bold;
+    font-size: 22px;
+    color: #fff;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+.navbar a:hover {
+    color: #ff2b75;
+}
+
+.buy-btn {
+    border: 1px solid #ff2b75;
+    padding: 5px 15px;
+    border-radius: 5px;
+}
+
+/*============= Hero Section =============*/
+.hero-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 100px 50px;
+    flex-wrap: wrap;
+}
+
+.hero-text {
+    max-width: 50%;
+}
+
+.hero-text h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.hero-text h1 span {
+    color: #ff2b75;
+}
+
+.hero-text p {
+    font-size: 16px;
+    color: #b0b0b0;
+    margin-bottom: 20px;
+}
+
+.social-icon a {
+    margin-right: 15px;
+    color: white;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.social-icon a:hover {
+    color: #ff2b75;
+}
+
+.hero-img img {
+    max-width: 400px;
+    border-radius: 10px;
+}
